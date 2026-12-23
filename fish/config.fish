@@ -34,6 +34,12 @@ end
 function kys
     shutdown now $argv
 end
+function KYS
+    shutdown now $argv
+end
+function update
+    yay -Syu && flatpack update
+end
 function form
     setsid -f zathura "$HOME/School/Year 12/forumal-sheet-math.pdf" </dev/null >/dev/null 2>&1
     exit
